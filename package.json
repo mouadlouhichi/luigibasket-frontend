@@ -53,7 +53,7 @@
   "dependencies": {
     "@auth/core": "^0.15.2",
     "@auth/drizzle-adapter": "^0.3.2",
-    "@authsignal/node": "^0.0.48",
+    "@authsignal/node": "^0.0.50",
     "@cspell/dict-companies": "^3.0.24",
     "@cspell/dict-de-de": "^3.1.0",
     "@cspell/dict-es-es": "^2.2.6",
